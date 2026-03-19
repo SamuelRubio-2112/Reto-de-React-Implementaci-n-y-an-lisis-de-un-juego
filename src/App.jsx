@@ -1,12 +1,23 @@
 import react from 'react';
-import HelloWorld from './HelloWorld.jsx';
 
-function App() {
+export default function Square() {
   return (
-    <div className="App">
-      <HelloWorld />
-    </div>
+    <>
+      <div className="board-row">
+        <button className="square">1</button>;
+        <button className="square">2</button>;
+        <button className="square">3</button>;
+      </div>
+      <div className="board-row">
+        <button className="square">1</button>;
+        <button className="square">2</button>;
+        <button className="square">3</button>;
+      </div>
+      <div className="board-row">
+        <button className="square">1</button>;
+        <button className="square">2</button>;
+        <button className="square">3</button>;
+      </div>
+    </>
   );
 }
-
-export default App;
